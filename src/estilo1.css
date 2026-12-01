@@ -1,0 +1,124 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+
+.padre {
+  max-width: 1000px;
+  margin: 20px auto;
+  background-color: white;
+  border: 2px solid green;
+}
+
+
+.titulos {
+  background-color: red;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  border-bottom: 2px solid green;
+}
+
+
+.menu {
+  background-color: darkgreen;
+  padding: 10px;
+  text-align: center;
+  border-bottom: 2px solid green;
+}
+
+.menu button {
+  margin: 5px;
+  padding: 8px 14px;
+  background-color: white;
+  color: darkgreen;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.menu button:hover {
+  background-color: gold;
+}
+
+/* 3. Zona del medio: Contenido (izquierda) + Redes (derecha) */
+.madre {
+  display: flex;
+}
+
+.contenido {
+  width: 70%;
+  padding: 20px;
+  border-right: 2px solid green;
+}
+
+.redes {
+  width: 30%;
+  padding: 20px;
+  background-color: #fff8e7;
+}
+
+.footer {
+  background-color: darkgreen;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  border-top: 2px solid green;
+}
+
+
+.tarjeta{
+  border: 2px solid red;
+  border-radius: 8px;
+  padding: 12px;
+  margin-top: 10px;
+  background-color: #fffafa;
+}
+
+
+.grilla-6 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.grilla-6 img {
+  width: 100%;
+  height: 110px;
+  object-fit: cover;
+  border: 1px solid green;
+}
+
+.caja-carrusel {
+  margin-top: 15px;
+  border: 2px solid darkgreen;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.caja-carrusel img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+.redes a {
+  display: block;
+  margin-bottom: 10px;
+  padding: 8px 10px;
+  background-color: white;
+  color: darkgreen;
+  text-decoration: none;
+  border: 1px solid green;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.redes a:hover {
+  background-color: red;
+  color: white;
+  border-color: red;
+}
